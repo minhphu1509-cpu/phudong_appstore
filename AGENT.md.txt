@@ -1,0 +1,36 @@
+# Project Instructions for Codex
+
+## Product
+This project is a mini app-store website named PhuDong App Library.
+
+## Language
+Use English for code, variables, functions, comments, and technical documentation.
+Use Vietnamese for user-facing UI text by default.
+
+## Code Quality
+Use TypeScript strictly.
+Use reusable components.
+Avoid duplicated logic.
+Use server actions or API routes consistently.
+Validate all input with Zod.
+Use Prisma for database access.
+Keep business logic in /lib when possible.
+
+## Security
+Never store plain-text passwords.
+Hash passwords with bcrypt or Argon2.
+Do not expose server secrets to the client.
+Protect admin routes.
+Sanitize markdown.
+Validate upload file types and sizes.
+Add rate limiting to login and unlock routes.
+
+## UI
+Use Tailwind CSS and shadcn/ui.
+Design a modern app-store-inspired UI.
+Do not copy Google Play branding or assets.
+Make all pages responsive.
+
+## Deployment
+The app must be deployable to Vercel.
+Include .env.example and README setup instructions.
